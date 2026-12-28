@@ -1,0 +1,5 @@
+query,rows_returned,columns,top_row
+Customers and revenue by cohort,4,"cohort_month, customers, total_revenue_aed",cohort_month=2026-01; customers=25; total_revenue_aed=217137.92
+Active customers by cohort and activity month,28,"cohort_month, activity_month, active_customers, revenue_aed",cohort_month=2026-01; activity_month=2026-01; active_customers=25; revenue_aed=68198.64
+Repeat customers (active in 3+ months),10,"customer_id, cohort_month, active_months, lifetime_revenue_aed",customer_id=CUST-093; cohort_month=2026-04; active_months=7; lifetime_revenue_aed=23507.55
+Revenue per customer by cohort,4,"cohort_month, revenue_per_customer_aed",cohort_month=2026-01; revenue_per_customer_aed=8685.52
