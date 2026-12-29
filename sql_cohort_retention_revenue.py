@@ -63,6 +63,7 @@ def analyse_sql_cohort_retention_revenue():
                "Total rows returned": int(summary["rows_returned"].sum()),
                "Queries returning data": int((summary["rows_returned"] > 0).sum())}
 
+    summary = summary.rename(columns={'query': 'cohort_query', 'columns': 'output_columns', 'top_row': 'headline_result'})
     return metrics, summary, notes
 
 
